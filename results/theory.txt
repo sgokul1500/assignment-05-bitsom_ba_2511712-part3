@@ -1,0 +1,53 @@
+
+
+1. WHY RNNs STRUGGLE WITH LONG-TERM DEPENDENCIES
+------------------------------------------------
+RNNs process sequences step-by-step.
+As sequences become longer,
+earlier information gets forgotten.
+
+This causes the vanishing gradient problem.
+
+------------------------------------------------
+
+2. HOW LSTMs HELP
+-----------------
+LSTMs use memory cells and gates:
+
+- Forget Gate
+- Input Gate
+- Output Gate
+
+These help preserve important information.
+
+------------------------------------------------
+
+3. WHAT ATTENTION SOLVES
+------------------------
+Attention allows the model to focus
+on important words in the sequence.
+
+This improves:
+- Translation
+- Summarization
+- Chatbots
+
+------------------------------------------------
+
+4. WHY TRANSFORMERS ARE IMPORTANT
+---------------------------------
+Transformers use self-attention
+and parallel processing.
+
+Advantages:
+- Faster training
+- Better accuracy
+- Handles long-range dependencies
+
+Modern models like:
+- BERT
+- GPT
+- T5
+
+are transformer-based.
+

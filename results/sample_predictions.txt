@@ -1,0 +1,23 @@
+SAMPLE PREDICTIONS
+
+      Actual Predicted
+0    neutral   neutral
+1   positive  positive
+2    neutral   neutral
+3   negative  negative
+4   negative  negative
+5   negative  negative
+6   negative  negative
+7    neutral   neutral
+8   negative  negative
+9   negative  negative
+10  negative  negative
+11  negative  negative
+12  negative  negative
+13   neutral   neutral
+14  negative  negative
+15  negative  negative
+16  positive  positive
+17   neutral   neutral
+18  negative  negative
+19  negative  negative

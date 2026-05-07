@@ -1,0 +1,48 @@
+
+
+INPUT SEQUENCE
+---------------
+The input sentence is converted into sequences of integers.
+
+Example:
+"I need help with payment"
+
+becomes:
+
+[12, 45, 78, 91]
+
+------------------------------------------------
+
+EMBEDDING LAYER
+---------------
+The embedding layer converts words into dense vectors.
+
+------------------------------------------------
+
+LSTM LAYER
+----------
+The LSTM processes text sequentially
+while remembering important information.
+
+------------------------------------------------
+
+OUTPUT LAYER
+------------
+The output layer predicts sentiment class:
+- positive
+- negative
+- neutral
+
+------------------------------------------------
+
+LOSS FUNCTION
+--------------
+Sparse Categorical Crossentropy is used
+for multi-class classification.
+
+------------------------------------------------
+
+EVALUATION METRIC
+-----------------
+Accuracy is used to evaluate model performance.
+
